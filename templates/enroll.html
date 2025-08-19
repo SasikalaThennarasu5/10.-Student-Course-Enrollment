@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h3 class="mb-3">Enroll in a Course</h3>
+<form method="POST">
+  {{ form.hidden_tag() }}
+  <div class="mb-3">{{ form.course.label }} {{ form.course(class="form-select") }}</div>
+  <button class="btn btn-success">Enroll</button>
+</form>
+{% endblock %}

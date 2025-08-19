@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<h3 class="mb-3">My Enrollments</h3>
+{% if enrollments %}
+  <ul class="list-group">
+    {% for e in enrollments %}
+      <li class="list-group-item">
+        {{ e.course.title }}
+      </li>
+    {% endfor %}
+  </ul>
+{% else %}
+  <div class="alert alert-warning">No enrollments yet.</div>
+{% endif %}
+{% endblock %}
